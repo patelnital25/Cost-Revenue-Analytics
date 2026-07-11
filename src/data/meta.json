@@ -1,0 +1,77 @@
+{
+  "company": "Meridian Software Inc.",
+  "currency": "USD",
+  "generatedFrom": "2024-07",
+  "generatedTo": "2026-06",
+  "months": [
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "departments": [
+    "Engineering",
+    "Product Management",
+    "QA",
+    "DevOps/Infrastructure",
+    "Data & Analytics",
+    "Design/UX",
+    "Sales",
+    "Marketing",
+    "Customer Success",
+    "G&A"
+  ],
+  "regions": [
+    "North America",
+    "EMEA",
+    "APAC",
+    "LATAM"
+  ],
+  "products": [
+    "Meridian Core Platform",
+    "Meridian Analytics Cloud",
+    "Meridian AI Copilot",
+    "Meridian Connect"
+  ],
+  "segments": [
+    "Enterprise",
+    "Mid-Market",
+    "SMB"
+  ],
+  "revenueTypes": [
+    "Recurring",
+    "OneTime"
+  ],
+  "categories": [
+    "Personnel (Salary & Benefits)",
+    "Cloud Infrastructure",
+    "LLM/AI Usage",
+    "Software Licenses & SaaS Tools",
+    "Third-Party Contractors/Vendors",
+    "Facilities & Office",
+    "Travel & Expenses",
+    "Marketing & Sales Programs",
+    "Professional Services (Legal/Audit/Consulting)"
+  ],
+  "shared": "Shared/Corporate"
+}
